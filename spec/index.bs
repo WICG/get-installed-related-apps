@@ -43,13 +43,9 @@ It is important to allow websites to detect if an app is installed, whether a na
     const installedApps = await navigator.getInstalledRelatedApps();
     const nativeApp = installedApps.find(app => app.id === 'com.example.myapp');
 
-    if (nativeApp && doesVersionSendPushMessages(nativeApp.version)) {
-      // There's an installed native app that handles sending push messages.
-      // No need to do anything.
-      return;
+    if (!nativeApp || !doesVersionSendPushMessages(nativeApp.version)) {
+      // Create a push subscription.
     }
-
-    // Create a push subscription.
   </pre>
 
     In the above example, <i>doesVersionSendPushMessages</i> is a developer-defined function.
