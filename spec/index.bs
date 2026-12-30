@@ -180,4 +180,5 @@ partial interface Navigator {
   1. Return |promise|.
 
 </div>
+</div>
 
