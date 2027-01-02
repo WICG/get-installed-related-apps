@@ -82,7 +82,7 @@ An [=installed app=] represents an application that is installed on the user's d
 An <dfn>installed app</dfn> consists of:
 <div dfn-for="installed app">
 
-* An <dfn>id</dfn> (a {{DOMString}}). This a unique identifier for an application within the [=platform=] it belongs to.
+* An <dfn>id</dfn> (a {{DOMString}}). This is a unique identifier for an application within the [=platform=] it belongs to.
 * A <dfn>version</dfn> (a {{USVString}}). This is the version of the application, as defined by the [=platform=].
 * <dfn>Fingerprints</dfn> (a [=/list=] of {{Fingerprint}}s). These are cryptographic values for identifying the application defined within the application metadata.
 * <dfn>relatedURLs</dfn> (a [=/set=] of {{/URL}}s). These are {{URL/origin}}s of related web applications declared within the application. 
